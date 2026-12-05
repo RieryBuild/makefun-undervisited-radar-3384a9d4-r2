@@ -6,6 +6,7 @@ def med(a):
     return s[n // 2] if n % 2 else (s[n // 2 - 1] + s[n // 2]) / 2
 
 def slp(p):
+    p = [(i, y) for i, y in p if y]
     n = len(p)
     if n < 2:
         return None
